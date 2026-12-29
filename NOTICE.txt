@@ -1,0 +1,5 @@
+Copyright (c) 2026 Sanjay K. All rights reserved.
+
+You may download and install the PhoneWheel APK for personal use. This repository distributes a prebuilt application package; the Android Studio source project is not included.
+
+The original repository is controlled by its owner. A fork or downloaded copy is separate and does not modify the original. Permission to modify, repackage, sell, or redistribute the APK is not granted by this notice.
