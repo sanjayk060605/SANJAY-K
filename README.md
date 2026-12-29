@@ -8,7 +8,7 @@ It is built for the simple setup: **phone → Bluetooth → Windows → game**. 
 
 ## Download
 
-**[Download PhoneWheel v1.0 for Android](PhoneWheel-v1.0.apk?raw=1)**
+**[Download PhoneWheel v1.0 for Android](https://github.com/sanjayk060605/SANJAY-K/releases/download/V1.0/PhoneWheel.apk)**
 
 Download the APK to your phone, install it, and follow the pairing steps below.
 
